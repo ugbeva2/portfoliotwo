@@ -1,0 +1,13 @@
+.navbar {
+    background-color: lightgray;
+}
+
+.nav-list {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+.section-title {
+    color: rgb(0, 255, 110);
+}

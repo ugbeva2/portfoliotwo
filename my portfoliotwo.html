@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header and Navbar -->
+    <header>
+        <h1>My Portfolio</h1>
+
+        <nav class="Navbar">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#home">Home</a></li>
+                <li class="nav-item"><a href="#about">About</a></li>
+                <li class="nav-item"><a href="#work">Work</a></li>
+                <li class="nav-item"><a href="#resume">Resume</a></li>
+                <li class="nav-item"><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <main>
+
+        <section id="home">
+            <h2>Home</h2>
+            <p>Welcome to my personal portfolio website.</p>
+
+            <!-- Video -->
+            <video width="400" controls>
+                <source src="assets/video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section">
+            <h2 class="section-title">About Me</h2>
+
+            <p class="about-text">
+                I am a web development student learning HTML and building websites.
+            </p>
+</section>
+            <!-- List -->
+            <h3>Skills</h3>
+            <ul>
+                <li>HTML</li>
+                <li>GitHub</li>
+                <li>Web Design</li>
+            </ul>
+
+            <!-- Audio -->
+            <audio controls>
+                <source src="assets/audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <!-- Work Section -->
+        <section id="work">
+            <h2>My Work</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Project</th>
+                        <th>Description</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Portfolio Website</td>
+                        <td>I will build a Portfolio Website</td>
+                        <td>2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blog Site</td>
+                        <td>I will build a Blog Site</td>
+                        <td>2027</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume">
+            <h2>Resume</h2>
+
+            <!-- Local Link -->
+            <p>
+                <a href="assets/resume.pdf" download>Download My Resume</a>
+            </p>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <!-- HTML Form -->
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label><br>
+                <input type="text" id="name" name="name"><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message"></textarea><br><br>
+
+                <input type="submit" value="Send Message">
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Portfolio Website</p>
+    </footer>
+
+</body>
+</html>
